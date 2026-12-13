@@ -1,5 +1,7 @@
 # Go2 3DGS Image-Goal Navigation
 
+[个人改进与验收步骤](NAVIGATION_IMPROVEMENTS.md) · [Docker 环境](DOCKER.md) · [实验记录](EXPERIMENTS.md)
+
 ## Overview
 
 This project implements image-goal navigation for a Unitree Go2 quadruped using a prebuilt **3D Gaussian Splatting (3DGS) map**. Given a goal photo of a single-floor indoor scene, the robot estimates its pose from live RGB-D observations and odometry, then combines global route planning with a learned local policy to reach the vicinity of the photo's capture location.
